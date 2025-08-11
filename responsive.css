@@ -1,0 +1,490 @@
+:root {
+    --breakpoint-sm: 480px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1280px;
+    /* altura e largura */
+    --altura: 3046px;
+    --largura: 1002px;
+    /* cores */
+    --verde-claro: #a7f3d0;
+    --verde-escuro: #065f46;
+}
+
+@media (min-width: 768px) {
+    header {
+        width: var(--largura);
+        height: 59px;
+        gap: 100px;
+    }
+
+    #logo {
+        width: 107px;
+        height: 17px;
+    }
+
+    nav>ul {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        gap: 0;
+    }
+
+    nav>ul>li {
+        display: flex;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        width: 71px;
+        height: 17px;
+    }
+
+    nav>ul>li>a {
+        font-size: 11px;
+        text-decoration: none;
+
+    }
+
+    nav>button {
+        font-size: 11px;
+        width: 133px;
+        height: 36px;
+    }
+
+    main {
+        width: var(--largura);
+        height: 100%;
+        margin-top: 0;
+        padding-top: 0;
+    }
+
+    .sessao_um {
+        justify-content: center;
+        position: relative;
+        overflow: hidden;
+        flex-direction: column;
+        width: var(--largura);
+        height: 417px;
+        margin-top: 0px;
+        gap: 30px;
+    }
+
+    h1 {
+        width: 100%;
+        font-size: 44px;
+    }
+
+    p {
+        width: 100%;
+        font-size: 11px;
+    }
+
+    .conteiner_sessao>div>button {
+        width: 89px;
+        height: 36px;
+        font-size: 11px;
+    }
+
+    #computador {
+        width: 272px;
+        height: 283px;
+    }
+
+    .conteiner_sessao {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .carousel-slaider {
+        width: var(--largura);
+        gap: 0;
+    }
+
+    #card_um {
+        width: 100%;
+
+    }
+
+    #card_dois {
+        width: 100%;
+
+    }
+
+    #card_tres {
+        width: 100%;
+
+    }
+
+    .slaider {
+        display: none;
+    }
+
+    #carousel-nav {
+        width: 100px;
+        height: 20px;
+        bottom: 20px;
+        display: flex;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        flex-direction: row;
+        gap: 3px;
+    }
+
+    .nav_dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        cursor: pointer;
+        color: transparent;
+        /* Cor padrão: verde claro */
+        border: 1px solid rgba(255, 255, 255, 0.7);
+        transition: background-color 0.3s ease;
+    }
+
+    .sessao_dois {
+        height: 780px;
+        padding-top: 20px;
+    }
+
+    .conteiner_outros_clientes>h2 {
+        font-size: 25px;
+        width: 378px;
+    }
+
+    .conteiner_outros_clientes>p {
+        text-align: center;
+        font-size: 10px !important;
+        height: 13px;
+    }
+
+    .sessao_dois>div>#icones-de-clientes {
+        width: 780px;
+    }
+
+    .organizacao_tem {
+        gap: 60px;
+    }
+
+    .conteiner_ul {
+        width: 208px;
+        height: 182px;
+    }
+
+    .organizacao_tem>ul>li>img {
+        width: 45px;
+        height: 38px;
+    }
+
+    .organizacao_tem>ul>li>h2 {
+        font-size: 19px;
+        width: 160px;
+    }
+
+    .organizacao_tem>ul>li>p {
+        width: 175px;
+        font-size: 10px;
+    }
+
+    .conteiner_final {
+        gap: 20px;
+    }
+
+    .conteiner_final>img {
+        width: 307px;
+        height: 301px;
+    }
+
+    .conteiner_final>div {
+        width: 418px;
+        gap: 10px;
+    }
+
+    .conteiner_final>div>h2 {
+        font-size: 25px;
+    }
+
+    .conteiner_final>div>button {
+        width: 105px;
+        height: 36px;
+        font-size: 11px;
+    }
+
+    .sessao_tres {
+        height: 203px;
+    }
+
+    #conteiner_do_h2 {
+        width: 376px;
+        height: 85px;
+        display: flex;
+        justify-content: center;
+    }
+
+    #conteiner_do_h2>h2 {
+        font-size: 25px;
+    }
+
+    #conteiner_icones {
+        width: 376px;
+        height: 114px;
+    }
+
+    .card {
+        width: 177px;
+        height: 43px;
+        justify-content: left;
+    }
+
+    .icone {
+        width: 33px;
+        height: 33px;
+    }
+
+    .card>.quantidade {
+        display: flex;
+        flex-direction: column;
+        text-align: left;
+        justify-content: left;
+    }
+
+    .card>div>h2 {
+        font-size: 19px;
+    }
+
+    .card>div>p {
+        font-size: 11px;
+    }
+
+    .sessao_quatro {
+        height: 301px;
+        gap: 40px;
+    }
+
+    .sessao_quatro>img {
+        width: 307px;
+        height: 301px;
+    }
+
+    .sessao_quatro>div {
+        width: 460px;
+        height: 215px;
+        gap: 22px;
+    }
+
+    .sessao_quatro>div>h2 {
+        font-size: 25px;
+        width: 418px;
+    }
+
+    .sessao_quatro>div>p {
+        font-size: 11px;
+        width: 418px;
+    }
+
+    .sessao_quatro>div>button {
+        font-size: 11px;
+        width: 105px;
+        height: 36px;
+    }
+
+    .sessao_cinco {
+        height: 271px;
+        gap: 54px;
+    }
+
+    .sessao_cinco>figure {
+        width: 801px;
+        height: 271px;
+    }
+
+    .sessao_cinco>figure>img {
+        width: 226px;
+        height: 226px;
+    }
+
+    .sessao_cinco>figure>blockquote>p {
+        width: 520px;
+        height: 117px;
+        font-size: 11px;
+    }
+
+    blockquote>div>cite {
+        font-size: 14px;
+    }
+
+    #icones_de_clientes {
+        width: 343px;
+        height: 36px;
+    }
+
+    #veja_mais {
+        font-size: 14px;
+    }
+
+    #veja_mais>img {
+        width: 17px;
+        height: 17px;
+    }
+
+    .sessao_seis {
+        height: 354px;
+        margin-bottom: 30px;
+
+    }
+
+    .sessao_seis_conteiner {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        width: 772px;
+    }
+
+    .sessao_seis>div>h2 {
+        font-size: 25px;
+        width: 772px;
+    }
+
+    .sessao_seis>div>p {
+        font-size: 11px;
+        text-align: center;
+        align-items: center;
+        width: 437px;
+        height: 51px;
+
+    }
+
+    .conteiner_dos_artigos {
+        text-align: center;
+    }
+
+    article>img {
+        width: 256px;
+        height: 199px;
+    }
+
+    .cards_dois {
+        width: 220px;
+        height: 123px;
+    }
+
+    .cards_dois>h3 {
+        width: 198px;
+        height: 59px;
+        font-size: 14px;
+    }
+
+    .cards_dois>a {
+        width: 69px;
+        height: 20px;
+        font-size: 14px;
+    }
+
+    .sessao_sete {
+        height: 209px;
+    }
+
+    .sessao_sete>h2 {
+        font-size: 44px;
+        width: 600px;
+        height: 100px;
+    }
+
+    .sessao_sete>button {
+        font-size: 11px;
+        width: 124px;
+        height: 36px;
+
+    }
+
+    footer {
+        height: 229px;
+    }
+
+    footer>div {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 243px;
+        height: 150px;
+    }
+
+    footer> div > img {
+        width: 132px;
+        height: 20px;
+    }
+
+    footer>.conteiner_ps>p {
+        font-size: 9px;
+    }
+
+    .conteiner_redes_sociais {
+        height: 22px;
+    }
+
+    .redes_sociais {
+        width: 22px;
+        height: 22px;
+    }
+
+    .conteiner_sobre_empresa {
+        width: 442px;
+        height: 150px;
+        margin: 0;
+    }
+
+    .sobre_a_empresa {
+        width: 111px;
+        height: 140px;
+    }
+
+    .sobre_a_empresa>h3 {
+        font-size: 14px;
+        height: 40px;
+        width: 111px;
+        justify-content: first baseline;
+        margin: 0;
+        
+    }
+
+    .conteiner_email {
+        width: 140px;
+        height: 140px;
+    }
+
+    .conteiner_email > h3 {
+        font-size: 14px;
+        width: 140px;
+        height: 30px;
+        justify-content: first baseline;
+        margin: 0;
+    }
+
+    .sobre_a_empresa>.minha_lista {
+        height: 150px;
+        justify-content: space-between;
+    }
+
+    .sobre_a_empresa>ul>li>a {
+        font-size: 9px;
+    }
+
+    .formulario>input {
+        font-size: 13px;
+        width: 177px;
+        height: 27px;
+    }
+
+    .formulario>button {
+        height: 27px;
+    }
+
+    .formulario>button>img {
+        width: 13px;
+        height: 13px;
+    }
+}
